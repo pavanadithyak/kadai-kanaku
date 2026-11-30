@@ -1,0 +1,6 @@
+{
+  "name": "Kadai Kanakku — Voice Shop Ledger",
+  "description": "Multilingual voice-first daily kirana shop ledger for cash sales, customer udhaar tracking, and WhatsApp voice-note billing in Tamil, Hindi, and English.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

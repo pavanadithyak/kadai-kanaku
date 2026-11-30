@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+server.js
+.DS_Store
+*.log
+.env
+.env*
+!.env.example
+data/
+data/shop.json
+data/db.json
+data/prices.json

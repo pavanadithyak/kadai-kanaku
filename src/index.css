@@ -1,0 +1,210 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #eeedf0;
+  --color-surface: #fffefa;
+  --color-surface-soft: #eeedf0;
+  --color-track: #eeedf0;
+  --color-on-surface: #12142b;
+  --color-on-surface-variant: #5c5e70;
+  --color-divider: #ddd8cb;
+  --color-primary: #625087;
+  --color-primary-active: #4a396e;
+  --color-on-primary: #ffffff;
+  --color-listening: #cff25a;
+  --color-heard: #e8ecdf;
+  --color-owed: #8a5300;
+  --color-marker: #c87a60;
+  --color-error-bg: #ffdad6;
+  --color-error-text: #93000a;
+
+  --font-sans: "Inter", "Noto Sans Tamil", "Noto Sans Devanagari", sans-serif;
+  --font-display: "Sora", "Inter", sans-serif;
+}
+
+:root {
+  --footer-h: 84px;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --footer-h: 92px;
+  }
+}
+
+@layer base {
+  html,
+  body {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+    color: #12142b;
+    font-family: "Inter", "Noto Sans Tamil", "Noto Sans Devanagari", sans-serif;
+    line-height: 1.5;
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+    background-color: #eeedf0;
+    background-image: linear-gradient(160deg, #cff25a 0%, #eeedf0 50%, #625087 100%);
+    background-attachment: fixed;
+  }
+
+  body.signup-screen-bg {
+    background-image: linear-gradient(160deg, #cff25a 0%, #eeedf0 65%, #d9d3e8 100%);
+  }
+
+  html[lang="ta"] body,
+  html[lang="hi"] body {
+    line-height: 1.6;
+  }
+
+  body {
+    overscroll-behavior-y: none;
+  }
+
+  :focus-visible {
+    outline: 3px solid #12142b;
+    outline-offset: 3px;
+  }
+}
+
+.font-display-amount {
+  font-family: "Sora", "Inter", sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+  user-select: none;
+}
+
+.material-symbols-filled {
+  font-variation-settings: "FILL" 1, "wght" 500, "GRAD" 0, "opsz" 24;
+  user-select: none;
+}
+
+/* Flat Pill Buttons (#12142b Primary & #cff25a Accent, min 56px, zero shadow/lift) */
+.btn-key {
+  min-height: 56px;
+  border-radius: 9999px;
+  box-shadow: none;
+  transform: none;
+  background-image: none;
+  transition: background-color 140ms ease, opacity 140ms ease;
+}
+
+.btn-key:focus-visible {
+  outline: 3px solid #12142b;
+  outline-offset: 3px;
+}
+
+.btn-key:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn-key-primary {
+  background-color: #12142b;
+  color: #ffffff;
+  border: none;
+}
+
+.btn-key-primary:hover:not(:disabled) {
+  background-color: #202347;
+}
+
+.btn-key-primary:active:not(:disabled) {
+  background-color: #0b0d1c;
+}
+
+.btn-key-outline,
+.btn-key-lime {
+  background-color: #cff25a;
+  color: #12142b;
+  border: none;
+}
+
+.btn-key-outline:hover:not(:disabled),
+.btn-key-lime:hover:not(:disabled) {
+  background-color: #daf679;
+}
+
+.btn-key-outline:active:not(:disabled),
+.btn-key-lime:active:not(:disabled) {
+  background-color: #b9de3e;
+}
+
+.btn-text {
+  min-height: 56px;
+  background: transparent;
+  color: #12142b;
+  text-decoration: underline;
+  border: none;
+  box-shadow: none;
+  transform: none;
+  transition: opacity 140ms ease;
+}
+
+.btn-text:hover:not(:disabled) {
+  opacity: 0.78;
+}
+
+.btn-text:active:not(:disabled) {
+  opacity: 0.6;
+}
+
+.btn-text:focus-visible {
+  outline: 3px solid #12142b;
+  outline-offset: 3px;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.footer-safe {
+  padding-bottom: max(12px, env(safe-area-inset-bottom));
+}
+
+.pb-footer-clearance {
+  padding-bottom: calc(var(--footer-h) + env(safe-area-inset-bottom, 0px) + 24px);
+}
+
+@keyframes micPulseRing {
+  0% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  70% {
+    transform: scale(1.24);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.24);
+    opacity: 0;
+  }
+}
+
+.mic-pulse-ring {
+  animation: micPulseRing 1.5s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition: none !important;
+  }
+
+  .mic-pulse-ring {
+    animation: none !important;
+    transform: scale(1.12);
+    opacity: 0.85;
+  }
+}

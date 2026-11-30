@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_blank" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Noto+Sans+Tamil:wght@400;500;600&amp;family=Sora:wght@600&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: 'class', theme: { extend: { colors: { 'on-background': '#181b2a', 'surface-container-high': '#e6e6fc', 'tertiary': '#394800', 'secondary-fixed': '#ffdcbb', 'surface-variant': '#e0e1f6', 'surface-container-lowest': '#ffffff', 'on-primary': '#ffffff', 'error-container': '#ffdad6', 'outline-variant': '#cbc4d0', 'on-tertiary': '#ffffff', 'on-secondary-container': '#754600', 'primary-fixed': '#eaddff', 'surface-dim': '#d8d8ee', 'surface': '#fbf8ff', 'surface-bright': '#fbf8ff', 'background': '#fbf8ff', 'on-error-container': '#93000a', 'on-secondary': '#ffffff', 'surface-tint': '#67558c', 'secondary-fixed-dim': '#ffb869', 'inverse-primary': '#d2bcfb', 'inverse-surface': '#2d2f40', 'on-secondary-fixed': '#2b1700', 'tertiary-fixed': '#cdf059', 'on-primary-container': '#dbc8ff', 'primary': '#4a396e', 'surface-container': '#ececff', 'tertiary-container': '#4e6100', 'primary-fixed-dim': '#d2bcfb', 'outline': '#7a757f', 'tertiary-fixed-dim': '#b2d43e', 'on-tertiary-fixed-variant': '#3d4d00', 'primary-container': '#625087', 'on-tertiary-container': '#bddf49', 'on-tertiary-fixed': '#171e00', 'on-surface-variant': '#49454f', 'error': '#ba1a1a', 'on-error': '#ffffff', 'surface-container-low': '#f4f2ff', 'secondary-container': '#feb561', 'surface-container-highest': '#e0e1f6', 'inverse-on-surface': '#f0efff', 'secondary': '#885200', 'on-primary-fixed-variant': '#4f3d73', 'on-primary-fixed': '#221044', 'on-surface': '#181b2a', 'on-secondary-fixed-variant': '#673d00' }, borderRadius: { 'DEFAULT': '0.25rem', 'lg': '0.5rem', 'xl': '0.75rem', 'full': '9999px' }, spacing: { 'space-sm': '0.5rem', 'space-lg': '1.25rem', 'margin': '1rem', 'space-xs': '0.25rem', 'margin-tablet': '1.5rem', 'margin-desktop': '2rem', 'space-xxl': '2.5rem', 'space-xl': '1.75rem', 'gutter-tablet': '1.25rem', 'gutter-desktop': '1.5rem', 'gutter': '1rem', 'space-md': '0.875rem' }, fontFamily: { 'body-lg': ['Inter', 'Noto Sans Tamil', 'sans-serif'], 'display-amount-mobile': ['Sora', 'sans-serif'], 'display-amount': ['Sora', 'sans-serif'], 'body-md': ['Inter', 'Noto Sans Tamil', 'sans-serif'], 'headline-lg': ['Inter', 'Noto Sans Tamil', 'sans-serif'], 'label-action': ['Inter', 'Noto Sans Tamil', 'sans-serif'], 'headline-md': ['Inter', 'Noto Sans Tamil', 'sans-serif'], 'label-sm': ['Inter', 'Noto Sans Tamil', 'sans-serif'], 'label-eyebrow': ['Inter', 'Noto Sans Tamil', 'sans-serif'] }, fontSize: { 'body-lg': ['18px', { lineHeight: '29px', fontWeight: '400' }], 'display-amount-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.01em', fontWeight: '600' }], 'display-amount': ['36px', { lineHeight: '44px', letterSpacing: '-0.02em', fontWeight: '600' }], 'body-md': ['16px', { lineHeight: '26px', fontWeight: '400' }], 'headline-lg': ['24px', { lineHeight: '38px', fontWeight: '600' }], 'label-action': ['18px', { lineHeight: '24px', fontWeight: '600' }], 'headline-md': ['20px', { lineHeight: '32px', fontWeight: '600' }], 'label-sm': ['14px', { lineHeight: '22px', fontWeight: '500' }], 'label-eyebrow': ['13px', { lineHeight: '20px', letterSpacing: '0.06em', fontWeight: '600' }] } } } };</script><style>@layer base{html,body{width:100%;min-height:100%;margin:0;padding:0;background-color:#fbf8ff;color:#181b2a;-webkit-tap-highlight-color:transparent;}body{overscroll-behavior-y:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen selection:bg-secondary-fixed selection:text-on-secondary-fixed"><main class="flex-1 flex flex-col w-full max-w-[390px] mx-auto p-space-lg pt-safe pb-safe bg-surface"><div class="flex flex-col w-full text-on-surface">
+<!-- Element 1: Top Navigation Bar (Back and Title clearly separated) -->
+<header class="flex items-center justify-between pb-space-md">
+<button aria-label="Go Back" class="inline-flex items-center gap-1.5 py-space-sm pr-space-md text-on-surface active:opacity-60 transition-opacity min-h-[56px] focus:outline-none" type="button">
+<span class="material-symbols-outlined text-[24px]">arrow_back</span>
+<span class="font-label-action text-label-action">பின்னால்</span>
+</button>
+<div class="flex items-center gap-space-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-[22px]">tune</span>
+</div>
+</header>
+<!-- Element 2: Page Title -->
+<div class="pt-space-xs pb-space-sm">
+<h1 class="font-headline-lg text-headline-lg font-bold text-on-surface tracking-tight">யாருக்கு பாக்கி?</h1>
+</div>
+<!-- Element 3: Eyebrow + Total Pending udhaar metric block -->
+<section aria-labelledby="total-pending-label" class="py-space-md flex flex-col gap-1.5">
+<div class="flex items-center gap-2">
+<span aria-hidden="true" class="w-[6px] h-[6px] rounded-full bg-secondary shrink-0"></span>
+<span class="font-label-eyebrow text-label-eyebrow uppercase text-on-surface-variant font-semibold tracking-wider" id="total-pending-label">மொத்த பாக்கி</span>
+</div>
+<div class="flex items-baseline justify-between">
+<span class="font-display-amount text-display-amount text-secondary tracking-tight">₹42,850</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">4 நபர்கள் நிலுவை</span>
+</div>
+</section>
+<!-- Element 4: Split ratio contextual summary bar -->
+<div class="w-full pb-space-lg">
+<div aria-valuemax="100" aria-valuemin="0" aria-valuenow="68" class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden flex" role="progressbar">
+<div class="bg-secondary h-full rounded-full transition-all duration-500" style="width: 68%;"></div>
+</div>
+<div class="flex justify-between items-center pt-2">
+<span class="font-label-sm text-label-sm text-secondary font-medium">பாக்கி 68%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">வரவு 32%</span>
+</div>
+</div>
+<!-- Element 5: Customer Ledger Rows (Plain rows, separated by tactile dividers, no cards/shadows) -->
+<section aria-label="Customer Udhaar Ledger" class="flex flex-col">
+<!-- Row 1: Suresh Kumar -->
+<div class="flex items-center justify-between py-space-md min-h-[56px] bg-surface-container-lowest/50 px-2 rounded-lg my-1">
+<div class="flex flex-col pr-3 flex-1 min-w-0">
+<span class="font-body-lg text-body-lg font-bold text-on-surface break-words leading-tight">சுரேஷ் குமார் (Suresh Kumar)</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant pt-0.5">18 நாட்கள் பாக்கி</span>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<span class="font-display-amount-mobile text-display-amount-mobile text-secondary font-semibold">₹1,850</span>
+<button aria-label="Remind Suresh Kumar via WhatsApp" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 min-h-[56px] rounded-full text-on-primary-container bg-primary-container/10 active:bg-primary-container active:text-on-primary transition-all focus:outline-none" type="button">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span class="font-label-sm text-label-sm font-semibold">நினைவூட்டு</span>
+</button>
+</div>
+</div>
+<div class="h-[1px] w-full bg-surface-container-high" role="separator"></div>
+<!-- Row 2: Bala Murugan -->
+<div class="flex items-center justify-between py-space-md min-h-[56px] px-2 rounded-lg my-1">
+<div class="flex flex-col pr-3 flex-1 min-w-0">
+<span class="font-body-lg text-body-lg font-bold text-on-surface break-words leading-tight">பால முருகன் (Bala Murugan)</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant pt-0.5">12 நாட்கள் பாக்கி</span>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<span class="font-display-amount-mobile text-display-amount-mobile text-secondary font-semibold">₹1,420</span>
+<button aria-label="Remind Bala Murugan via WhatsApp" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 min-h-[56px] rounded-full text-on-primary-container bg-primary-container/10 active:bg-primary-container active:text-on-primary transition-all focus:outline-none" type="button">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span class="font-label-sm text-label-sm font-semibold">நினைவூட்டு</span>
+</button>
+</div>
+</div>
+<div class="h-[1px] w-full bg-surface-container-high" role="separator"></div>
+<!-- Row 3: Meena Amma -->
+<div class="flex items-center justify-between py-space-md min-h-[56px] px-2 rounded-lg my-1">
+<div class="flex flex-col pr-3 flex-1 min-w-0">
+<span class="font-body-lg text-body-lg font-bold text-on-surface break-words leading-tight">மீனா அம்மா (Meena Amma)</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant pt-0.5">5 நாட்கள் பாக்கி</span>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<span class="font-display-amount-mobile text-display-amount-mobile text-secondary font-semibold">₹980</span>
+<button aria-label="Remind Meena Amma via WhatsApp" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 min-h-[56px] rounded-full text-on-primary-container bg-primary-container/10 active:bg-primary-container active:text-on-primary transition-all focus:outline-none" type="button">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span class="font-label-sm text-label-sm font-semibold">நினைவூட்டு</span>
+</button>
+</div>
+</div>
+<div class="h-[1px] w-full bg-surface-container-high" role="separator"></div>
+<!-- Row 4: Rajesh -->
+<div class="flex items-center justify-between py-space-md min-h-[56px] px-2 rounded-lg my-1">
+<div class="flex flex-col pr-3 flex-1 min-w-0">
+<span class="font-body-lg text-body-lg font-bold text-on-surface break-words leading-tight">ராஜேஷ் (Rajesh)</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant pt-0.5">2 நாட்கள் பாக்கி</span>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<span class="font-display-amount-mobile text-display-amount-mobile text-secondary font-semibold">₹750</span>
+<button aria-label="Remind Rajesh via WhatsApp" class="inline-flex items-center justify-center gap-1.5 px-3 py-2 min-h-[56px] rounded-full text-on-primary-container bg-primary-container/10 active:bg-primary-container active:text-on-primary transition-all focus:outline-none" type="button">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span class="font-label-sm text-label-sm font-semibold">நினைவூட்டு</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Element 6: Bottom bulk action trigger (Delightful quick-action for shop owner) -->
+<div class="pt-space-xl pb-space-sm mt-auto">
+<button class="w-full min-h-[56px] py-space-md px-space-lg rounded-full bg-primary-container text-on-primary font-label-action text-label-action flex items-center justify-center gap-2 active:opacity-90 transition-opacity focus:outline-none" onclick="triggerToast()" type="button">
+<span class="material-symbols-outlined text-[20px]">send_time_extension</span>
+<span>அனைவருக்கும் நினைவூட்டு (Send All)</span>
+</button>
+</div>
+<!-- Micro-interaction feedback toast -->
+<div class="opacity-0 transition-opacity duration-300 pointer-events-none fixed bottom-6 left-1/2 -translate-x-1/2 px-4 py-3 rounded-full bg-inverse-surface text-inverse-on-surface font-label-sm text-label-sm flex items-center gap-2 max-w-[340px] z-50" id="remind-toast">
+<span class="material-symbols-outlined text-[18px] text-tertiary-fixed">check_circle</span>
+<span>வாட்ஸ்அப் நினைவூட்டல் அனுப்பப்பட்டது!</span>
+</div>
+<script>
+    function triggerToast() {
+      const toast = document.getElementById('remind-toast');
+      if (toast) {
+        toast.classList.remove('opacity-0');
+        toast.classList.add('opacity-100');
+        setTimeout(() => {
+          toast.classList.remove('opacity-100');
+          toast.classList.add('opacity-0');
+        }, 2200);
+      }
+    }
+  </script>
+</div></main></body></html>

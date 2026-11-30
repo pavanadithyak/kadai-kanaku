@@ -1,0 +1,229 @@
+[
+  {
+    "id": "rice",
+    "rate": 60,
+    "defaultUnit": "kg",
+    "labels": {
+      "ta": "அரிசி",
+      "hi": "चावल",
+      "en": "Rice"
+    },
+    "unitLabels": {
+      "ta": "கிலோ",
+      "hi": "किलो",
+      "en": "kg"
+    },
+    "aliases": [
+      "rice",
+      "ponni rice",
+      "ponni",
+      "arisi",
+      "ponni arisi",
+      "அரிசி",
+      "பொன்னி அரிசி",
+      "चावल",
+      "chawal"
+    ]
+  },
+  {
+    "id": "sugar",
+    "rate": 45,
+    "defaultUnit": "kg",
+    "labels": {
+      "ta": "சர்க்கரை",
+      "hi": "चीनी",
+      "en": "Sugar"
+    },
+    "unitLabels": {
+      "ta": "கிலோ",
+      "hi": "किलो",
+      "en": "kg"
+    },
+    "aliases": [
+      "sugar",
+      "sakkarai",
+      "cheeni",
+      "chini",
+      "சர்க்கரை",
+      "चीनी",
+      "शक्कर"
+    ]
+  },
+  {
+    "id": "dal",
+    "rate": 130,
+    "defaultUnit": "kg",
+    "labels": {
+      "ta": "பருப்பு",
+      "hi": "दाल",
+      "en": "Dal"
+    },
+    "unitLabels": {
+      "ta": "கிலோ",
+      "hi": "किलो",
+      "en": "kg"
+    },
+    "aliases": [
+      "dal",
+      "daal",
+      "toor dal",
+      "moong dal",
+      "arhar dal",
+      "paruppu",
+      "thuvaram paruppu",
+      "பருப்பு",
+      "துவரம் பருப்பு",
+      "பாசிப்பருப்பு",
+      "दाल",
+      "अरहर दाल",
+      "मूंग दाल"
+    ]
+  },
+  {
+    "id": "salt",
+    "rate": 20,
+    "defaultUnit": "kg",
+    "labels": {
+      "ta": "உப்பு",
+      "hi": "नमक",
+      "en": "Salt"
+    },
+    "unitLabels": {
+      "ta": "கிலோ",
+      "hi": "किलो",
+      "en": "kg"
+    },
+    "aliases": [
+      "salt",
+      "tata salt",
+      "uppu",
+      "namak",
+      "உப்பு",
+      "नमक"
+    ]
+  },
+  {
+    "id": "atta",
+    "rate": 50,
+    "defaultUnit": "kg",
+    "labels": {
+      "ta": "கோதுமை மாவு",
+      "hi": "आटा",
+      "en": "Atta"
+    },
+    "unitLabels": {
+      "ta": "கிலோ",
+      "hi": "किलो",
+      "en": "kg"
+    },
+    "aliases": [
+      "atta",
+      "aata",
+      "wheat flour",
+      "flour",
+      "godhumai maavu",
+      "maavu",
+      "கோதுமை மாவு",
+      "மாவு",
+      "आटा"
+    ]
+  },
+  {
+    "id": "oil",
+    "rate": 150,
+    "defaultUnit": "packet",
+    "labels": {
+      "ta": "எண்ணெய்",
+      "hi": "तेल",
+      "en": "Oil"
+    },
+    "unitLabels": {
+      "ta": "பாக்கெட்",
+      "hi": "पैकेट",
+      "en": "packet"
+    },
+    "aliases": [
+      "oil",
+      "oil packet",
+      "cooking oil",
+      "sunflower oil",
+      "ennai",
+      "tel",
+      "எண்ணெய்",
+      "நல்லெண்ணெய்",
+      "तेल"
+    ]
+  },
+  {
+    "id": "tea",
+    "rate": 120,
+    "defaultUnit": "packet",
+    "labels": {
+      "ta": "டீ தூள்",
+      "hi": "चाय पत्ती",
+      "en": "Tea"
+    },
+    "unitLabels": {
+      "ta": "பாக்கெட்",
+      "hi": "पैकेट",
+      "en": "packet"
+    },
+    "aliases": [
+      "tea",
+      "tea powder",
+      "chai",
+      "chai patti",
+      "theiyilai",
+      "டீ தூள்",
+      "தேயிலை",
+      "चाय",
+      "चाय पत्ती"
+    ]
+  },
+  {
+    "id": "milk",
+    "rate": 30,
+    "defaultUnit": "packet",
+    "labels": {
+      "ta": "பால்",
+      "hi": "दूध",
+      "en": "Milk"
+    },
+    "unitLabels": {
+      "ta": "பாக்கெட்",
+      "hi": "पैकेट",
+      "en": "packet"
+    },
+    "aliases": [
+      "milk",
+      "paal",
+      "doodh",
+      "பால்",
+      "दूध"
+    ]
+  },
+  {
+    "id": "soap",
+    "rate": 40,
+    "defaultUnit": "piece",
+    "labels": {
+      "ta": "சோப்பு",
+      "hi": "साबुन",
+      "en": "Soap"
+    },
+    "unitLabels": {
+      "ta": "எண்ணம்",
+      "hi": "पीस",
+      "en": "piece"
+    },
+    "aliases": [
+      "soap",
+      "bath soap",
+      "soppu",
+      "sabun",
+      "சோப்பு",
+      "குளியல் சோப்பு",
+      "साबुन"
+    ]
+  }
+]
